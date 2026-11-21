@@ -1,0 +1,3 @@
+"""MITO-RESILIENCE-AI analysis package."""
+
+__version__ = "0.1.0"

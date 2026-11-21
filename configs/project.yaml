@@ -1,0 +1,27 @@
+seed: 20261120
+study:
+  name: MITO-RESILIENCE-AI
+  duration_weeks: 12
+  primary_endpoint: mitochondrial_resilience_score
+features:
+  positive:
+    - spare_respiratory_capacity
+    - atp_linked_respiration
+    - pgc1a_pathway
+    - mitophagy_pathway
+    - sleep_efficiency
+    - vo2max
+  negative:
+    - perceived_stress
+    - cortisol_auc
+    - crp
+    - il6
+    - insulin_resistance
+validation:
+  outer_folds: 5
+  inner_folds: 4
+  group_column: participant_id
+  bootstrap_iterations: 1000
+fairness:
+  strata: [sex, age_band, ancestry_group]
+  minimum_stratum_n: 30

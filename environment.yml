@@ -1,0 +1,13 @@
+name: mito-resilience-ai
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.12
+  - pandas>=2.2
+  - numpy>=2.0
+  - scikit-learn>=1.5
+  - scipy>=1.14
+  - statsmodels>=0.14
+  - pyyaml>=6
+  - snakemake-minimal>=8
+  - pytest>=8
+  - pip

@@ -1,0 +1,19 @@
+configfile: "../configs/project.yaml"
+
+rule all:
+    input:
+        "../results/models/demo_metrics.json"
+
+rule simulate:
+    output:
+        "../data/processed/demo_cohort.csv"
+    shell:
+        "python -m mitoresilience.simulation --output {output}"
+
+rule baseline:
+    input:
+        "../data/processed/demo_cohort.csv"
+    output:
+        "../results/models/demo_metrics.json"
+    shell:
+        "python -m mitoresilience.modeling --input {input} --output {output}"
