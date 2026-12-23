@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : MITO-RESILIENCE-AI
+# File        : src/mitoresilience/features.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Leakage-safe construction of the Mitochondrial Resilience Score."""
 
 from __future__ import annotations
